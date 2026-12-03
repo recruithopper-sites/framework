@@ -1,6 +1,6 @@
 # Framework Website
 
-Recruiting website for Framework (Sales). Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on November 27, 2026.
+Recruiting website for Framework (Sales). Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 3, 2026.
 
 ## Editing without a computer setup
 
@@ -38,6 +38,6 @@ Campaign fields you can paste into Telnyx:
 - **Opt-in workflow**: Users opt in via the contact form at https://framework.sites.recruithopper.com/#contact by checking an optional, unchecked SMS consent checkbox and providing their mobile number. Disclosures include brand name, message frequency, msg &amp; data rates, HELP/STOP, and links to the Privacy Policy (https://framework.sites.recruithopper.com/privacy.html) and Terms (https://framework.sites.recruithopper.com/terms.html).
 - **Sample message 1**: Framework: Hi {name}, your interview with {company} is confirmed for {date} at {time}. Reply STOP to opt out.
 - **Sample message 2**: Framework: New sales role in {city}: {title}. Interested? Reply YES and we will reach out. Reply STOP to opt out, HELP for help.
-- **HELP reply**: Framework: For help, email leighallenllc@proton.me or call (469) 224-7552. Msg &amp; data rates may apply. Reply STOP to opt out.
+- **HELP reply**: Framework: For help, email framework@recruithopper.com or call (469) 224-7552. Msg &amp; data rates may apply. Reply STOP to opt out.
 - **STOP reply**: Framework: You have been unsubscribed and will receive no further messages. Reply START to resubscribe.
 - **Opt-in confirmation**: Framework: Thanks for subscribing to recruiting updates. Msg frequency may vary. Msg &amp; data rates may apply. Consent is not a condition of purchase. Reply HELP for help, STOP to opt out.

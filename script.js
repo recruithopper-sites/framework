@@ -3,9 +3,9 @@
 // toll-free verification (exactly as on your EIN / IRS paperwork).
 const SITE = {
   legalName: "Leigh Allen Consulting",
-  email: "leighallenllc@proton.me",
+  email: "framework@recruithopper.com",
   phone: "(469) 224-7552",
-  address: "5319 Spanish Bluebells San Antonio TX 78261"
+  address: "5319 Spanish Bluebells, San Antonio, TX 78261"
 };
 // ==============================================================================
 
@@ -18,7 +18,10 @@ if (SITE.email) $$(".js-email").forEach(el => {
   el.href = "mailto:" + SITE.email;
 });
 if (SITE.phone) $$(".js-phone").forEach(el => {
-  el.innerHTML = `<a href="tel:${SITE.phone.replace(/[^\d+]/g, "")}">${SITE.phone}</a>`;
+  const a = document.createElement("a");
+  a.href = "tel:" + SITE.phone.replace(/[^\d+]/g, "");
+  a.textContent = SITE.phone;
+  el.replaceChildren(a);
 });
 if (SITE.address) $$(".js-address").forEach(el => (el.textContent = SITE.address));
 
