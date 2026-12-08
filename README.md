@@ -1,6 +1,6 @@
 # Framework Website
 
-Recruiting website for Framework (Sales). Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 3, 2026.
+Recruiting website for Framework (Sales). Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 8, 2026.
 
 ## Editing without a computer setup
 
