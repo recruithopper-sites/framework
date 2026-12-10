@@ -1,6 +1,6 @@
 # Framework Website
 
-Agent careers website for Framework, a life insurance agency. Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 9, 2026.
+Agent careers website for Framework, a life insurance agency. Live at https://framework.sites.recruithopper.com (GitHub Pages). Created with Recruit Hopper on December 10, 2026.
 
 ## Editing without a computer setup
 
